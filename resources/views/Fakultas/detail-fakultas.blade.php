@@ -7,7 +7,7 @@
                 <tr>
                     <td>Nama Fakultas</td>
                     <td>:</td>
-                    <td>{{$fakulta->name}}</td>
+                    <td>{{$fakulta->nama}}</td>
                 </tr>
                 <tr>
                     <td>Nama Dekan</td>

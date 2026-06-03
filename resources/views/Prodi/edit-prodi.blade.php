@@ -12,9 +12,12 @@
         </div>
     @endif
     
-    <form action="/prodi/{{ $prodi->id }}" method="post">
+    <form action="/prodi/{{ $prodi->id }}" method="post" enctype="multipart/form-data">
         @csrf
         @method('PUT')
+
+        <input type="text" name="nama_prodi"
+            value="{{ old('nama_prodi', $prodi->nama_prodi) }}">
         <div class="form-group">
             <input 
                 name="nama_prodi"

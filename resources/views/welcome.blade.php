@@ -7,6 +7,11 @@
             <a href="/fakultas.add">Add Fakultas</a>
             <a href="/fakultas.detail">Detail Fakultas</a>
             <a href="/fakultas.edit">Edit Fakultas</a>
+
+            <a href="/prodi">List Prodi</a>
+            <a href="/prodi.add">Add Prodi</a>
+            <a href="/prodi.detail">Detail Prodi</a>
+            <a href="/prodi.edit">Edit Prodi</a>
         </div>
     </x-layout>
 </html>

@@ -9,6 +9,11 @@ class Prodi extends Model
     protected $fillable = [
         'nama_prodi',
         'nama_kaprodi',
-        'alias_prodi'
+        'alias_prodi',
+        'photo_kaprodi'
     ];
+
+    public function fakultas(){
+        return $this->belongsTo(Fakultas::class, 'fakultas_id');
+    }
 }

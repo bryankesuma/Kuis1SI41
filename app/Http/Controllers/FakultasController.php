@@ -30,13 +30,13 @@ class FakultasController extends Controller
     public function store(Request $request)
     {
         $request->validate([
-            'name_fakultas' => ['required', 'min:3'],
-            'name_dekan' => ['required', 'min:3']
+            'nama_fakultas' => ['required', 'min:3'],
+            'nama_dekan' => ['required', 'min:3']
         ]);
 
         Fakultas::create([
-            'name' => $request->name_fakultas,
-            'dekan' => $request->name_dekan
+            'nama' => $request->nama_fakultas,
+            'dekan' => $request->nama_dekan
         ]);
 
         return redirect('fakultas')->with('success', "data berhasil di simpan");;
@@ -66,17 +66,17 @@ class FakultasController extends Controller
     public function update(Request $request, Fakultas $fakulta)
     {
         $request->validate([
-        'name_fakultas' => ['required', 'min:3'],
-         'name_dekan' => ['required', 'min:3']
+        'nama_fakultas' => ['required', 'min:3'],
+         'nama_dekan' => ['required', 'min:3']
         ]);
 
         Fakultas::create([
-            'name' => $request->name_fakultas,
-            'dekan' => $request->name_dekan
+            'nama' => $request->nama_fakultas,
+            'dekan' => $request->nama_dekan
         ]);
         $fakulta->update([
-            'name' => $request->name_fakultas,
-            'dekan' => $request->name_dekan
+            'nama' => $request->nama_fakultas,
+            'dekan' => $request->nama_dekan
         ]);
 
         return redirect('/fakultas')->with('success', "data berhasil di edit");;

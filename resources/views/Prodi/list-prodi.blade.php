@@ -31,11 +31,13 @@
                 @forelse ($fakultas as $item)
                     <tr>
                         <td>{{ $loop->iteration }}</td>
-                        <td>{{ $item->name }}</td>
-                        <td>{{ $item->dekan }}</td>
+                        <td>{{ $item->nama_prodi }}</td>
+                        <td>{{ $item->alias_prodi }}</td>
+                        <td>{{ $item->nama_kaprodi }}</td>
+                        <td>{{ $item->fakultas->nama_fakultas ?? 'Tidak ada fakultas ' }}</td>
                         <td class="d-flex gap-2">
                             <a
-                                href="/fakultas/{{ $item->id }}"
+                                href="/prodi{{ $item->id }}"
                                 class="btn btn-info btn-sm"
                             >
                                 Detail

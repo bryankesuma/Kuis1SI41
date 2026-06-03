@@ -19,15 +19,15 @@
         @csrf
         <div class="form-group">
             <input 
-                name="name_fakultas"
+                name="nama_fakultas"
                 type="text"
                 class="form-control"
-                value="{{ old('name_fakultas') }}"
+                value="{{ old('nama_fakultas') }}"
                 placeholder="Nama Fakultas">
         </div>
         <div class="form-group">
             <input
-                name="name_dekan"
+                name="nama_dekan"
                 type="text"
                 class="form-control"
                 placeholder="Nama Dekan">
